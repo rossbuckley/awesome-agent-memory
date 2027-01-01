@@ -39,6 +39,7 @@ A useful split the field keeps rediscovering:
 - [**Voyager**](https://arxiv.org/abs/2305.16291) (NeurIPS 2023) — lifelong agent that writes code *skills* from experience and stores them in a retrievable skill library.
 - [**Generative Agents**](https://arxiv.org/abs/2304.03442) (Park et al. 2023) — memory stream + reflection for believable agent behavior.
 - [**REMEMBERER**](https://arxiv.org/abs/2403.14381) — persistent experience memory of (goal, observation, action, value) records, retrieved to bias action selection.
+- [**MixUA**](https://arxiv.org/abs/2611.10439) — distills lessons from separate user-agent trajectories and assigns each one to a user-agent pair, user, agent, or global scope.
 
 ## Procedural / workflow-memory induction
 *The sub-field Howdex sits in — induce reusable routines from successful trajectories and reuse them.*
